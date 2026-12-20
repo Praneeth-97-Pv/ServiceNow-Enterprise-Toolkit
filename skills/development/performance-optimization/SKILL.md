@@ -2,7 +2,7 @@
 name: performance-optimization
 version: 1.0.0
 description: Comprehensive guide to identifying and resolving ServiceNow performance bottlenecks including GlideRecord optimization, query tuning, index management, caching strategies, and profiling techniques
-author: Happy Technologies LLC
+author: H Technologies LLC
 tags: [development, performance, optimization, scripting, best-practices, gliderecord, indexing, caching]
 platforms: [claude-code, claude-desktop, chatgpt, cursor, any]
 tools:
